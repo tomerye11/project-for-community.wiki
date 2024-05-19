@@ -27,11 +27,11 @@
 - **Name**: Approve/Reject Registration Form
 - **Brief Description**: The community center manager reviews and approves or rejects a volunteer's registration form.
 - **Actors**: Community Center Manager
-- **Preconditions**: The volunteer's registration form includes all required information, and a National Insurance form is available in the database.
+- **Preconditions**: The volunteer's registration form includes all required information, and a Bituah-Leumi form is available in the database.
 - **Basic Flow**:
   1. The manager receives a notification to review a new registration form.
   2. The manager reviews the information on the form.
-  3. If everything is correct, the manager approves the registration form and sends the relevant insurance form to the National Insurance Institute.
+  3. If everything is correct, the manager approves the registration form and sends the relevant insurance form to the Bituah-Leumi Institute.
   4. If there are issues, the manager rejects the form.
 - **Alternate Flows**: None.
 - **Exception Flows**:
@@ -65,18 +65,18 @@
   - Error Saving Data: If there is a problem saving the data, the system will try again.
 - **Post Conditions**: The data is stored in the database and ready for future use.
 
-**Database System Fills National Insurance Form**
-- **Name**: Automatic Filling of National Insurance Form
-- **Brief Description**: The system automatically fills out the National Insurance form using the data saved in the database.
+**Database System Fills Bituah-Leumi Form**
+- **Name**: Automatic Filling of Bituah-Leumi Form
+- **Brief Description**: The system automatically fills out the Bituah-Leumi form using the data saved in the database.
 - **Actors**: The system.
 - **Preconditions**: The volunteer's details are saved in the database.
 - **Basic Flow**:
   1. The system reads the required details from the database.
-  2. Fills out the National Insurance form.
+  2. Fills out the Bituah-Leumi form.
 - **Alternate Flows**: None.
 - **Exception Flows**:
   - Missing Data: If data is missing to complete the form, the system informs the manager.
-- **Post Conditions**: The National Insurance form is ready to be sent to the National Insurance Institute.
+- **Post Conditions**: The Bituah-Leumi form is ready to be sent to the Bituah-Leumi Institute.
 
 **Manager Adds New Volunteer Areas to Registration Form**
 - **Name**: Adding New Volunteer Areas
