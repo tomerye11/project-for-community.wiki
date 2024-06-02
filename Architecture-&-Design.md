@@ -25,5 +25,6 @@ Stores all the data related to users, forms, and volunteer areas.
 ***
 
 # Design
-![Design](https://github.com/tomerye11/project-for-community/assets/169161439/3dcab58d-fe19-4007-9a09-fcb2be62d825)
+
+![Design](https://github.com/tomerye11/project-for-community/assets/169161439/3d3ce945-ffac-4d1e-8aec-3ef90bc39b1d)
 
